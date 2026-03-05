@@ -5,6 +5,10 @@
 
 A browser game for learning and visualizing git commands.
 
+##[Learn React](https://react.dev/learn)
+[Archived Link](https://web.archive.org/web/20220101000000/https://reactjs.org/)
+A website to help learn React!
+
 ## [Scratch](https://scratch.mit.edu/)
 [Archived Link](https://web.archive.org/web/20240107012925/https://scratch.mit.edu/)
 
@@ -14,3 +18,4 @@ A simple coding program with a graphical interface.
 [Archived Link](https://web.archive.org/web/20210607193108/https://www.vulkan.org/tools)
 
 A website containing GPU resources for Vulkan.
+
